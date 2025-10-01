@@ -1,0 +1,15 @@
+body{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: medium ;
+font-style: oblique;
+margin: auto;
+padding  20px;
+}
+header{
+    background-color: Pink;
+color: slategrey;
+padding: 10px;
+text-align:center;
+}
+main{padding: 25px;
+}

@@ -3,13 +3,19 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 font-size: medium ;
 font-style: oblique;
 margin: auto;
-padding  20px;
+padding  40px;
 }
 header{
-    background-color: Pink;
+background-color: Pink;
 color: slategrey;
 padding: 10px;
 text-align:center;
 }
-main{padding: 25px;
+main{
+background-color: rgb(233, 121, 177);
+color: black
+padding: 25px;
+}
+footer{
+    background-color: rgb(233, 121, 177);
 }
